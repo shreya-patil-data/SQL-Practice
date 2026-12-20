@@ -11,6 +11,6 @@ SELECT * FROM Employee;
 
 --2.Insert Employee Data
 INSERT INTO Employee (id, name, Salary)
-(1, 'shreya', 30000)
-(2, 'Priya', 40000)
-(3, 'Rahul', 35000)
+(1, 'shreya', 30000),
+(2, 'Priya', 40000),
+(3, 'Rahul', 35000);
