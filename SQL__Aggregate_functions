@@ -1,0 +1,46 @@
+--1.COUNT()
+--Total number of employees
+SELECT COUNT(*)
+FROM employee;
+
+--2.SUM()
+Total salary of employee
+SELECT SUM(salary)
+FROM employee;
+
+--3.AVG()
+--Average salary
+SELECT AVG(salary)
+FROM employee;
+
+--4.MAX()
+--Highest salary
+SELECT MAX (salary)
+FROM employee;
+
+--5.MIN()
+Lowest salary
+SELECT MIN (salary)
+From employee;
+
+--6.Count with WHRERE
+SELECT COUNT(*)
+FROM employee
+WHERE department = 'IT';
+
+--7.Aggregate functions with GROUP BY
+SELECT department,
+       COUNT(*) AS total_employees,
+       SUM(salary) AS total_salary,
+       AVG(salary) AS average_salary,
+       MAX(salary) AS highest_salary,
+       MIN(salary) AS lowest_salary
+FROM employee
+GROUP BY department;
+
+--8.GROUP BY with Having 
+SELECT department, AVG(salary) AS
+average_salary
+FROM employee
+GROUP BY department
+HAVING AVG(salary) > 30000;
